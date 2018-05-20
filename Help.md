@@ -6,7 +6,7 @@ Under construction.
 # Request Configuration
 Under construction.
 
-# Results Detail
+# Results Detail List
 Under construction.
 
 # Result Detail
