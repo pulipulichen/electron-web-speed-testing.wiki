@@ -6,8 +6,8 @@ Under construction.
 # Request Configuration
 Under construction.
 
-# Results Detail List
+# Job Result
 Under construction.
 
-# Result Detail
+# Response Result
 Under construction.
